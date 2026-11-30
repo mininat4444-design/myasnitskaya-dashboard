@@ -6,164 +6,156 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Потребности в преподавателях · Yoga Space</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@400;500;600;700&display=swap">
 <style>
-/* YogaSpace: бежевый фон, зелёный вместо чёрного, оранжевый акцент, голубая подложка; тонкие орбиты */
-html, body { margin: 0; background: #fdf6f0; } * { box-sizing: border-box; }
-.tn {
-  --ys-bg: #fdf6f0; --ys-green: #5c6937; --ys-green-2: #7c8760; --ys-orange: #f0803b;
-  --ys-blue: #cae7fb; --ys-blue-soft: #e5f3fd; --ys-sand: #f0eae4; --ys-line: #d7d9cd;
-  --ys-serif: 'Playfair Display', 'Times New Roman', Georgia, serif;
-  --ys-sans: 'Montserrat', 'Segoe UI', Arial, sans-serif;
-  background: var(--ys-bg); color: var(--ys-green); font-family: var(--ys-sans); font-weight: 400;
-  display: flex; flex-direction: column; gap: 40px; padding-bottom: 48px; color-scheme: light;
+:root{
+  --green:#5C6937; --green-light:#8a9d50; --green-pale:#e8edda;
+  --cream:#FDF6F0; --cream-dark:#f0e8df; --orange:#F0803B;
+  --dark:#2C2C2A; --mid:#6b6b67; --border:#d8d0c4; --white:#ffffff;
+  --radius:12px; --shadow:0 2px 16px rgba(44,44,42,0.08);
+  color-scheme: light;
 }
-.tn-pad { padding-left: max(16px, 4vw); padding-right: max(16px, 4vw); }
-.tn-hero { position: relative; overflow: hidden; background: var(--ys-green); color: var(--ys-bg); padding-top: 14px; padding-bottom: 20px; }
-.tn-orbits { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-.tn-orbits ellipse, .tn-orbits circle { fill: none; stroke: rgba(253,246,240,.45); stroke-width: 1; vector-effect: non-scaling-stroke; }
-.tn-hero > :not(.tn-orbits) { position: relative; }
-.tn-logo { display: flex; align-items: center; gap: 10px; font-weight: 300; letter-spacing: .14em; font-size: 15px; text-transform: uppercase; }
-.tn-logo svg { width: 34px; height: 22px; }
-.tn-logo svg * { fill: none; stroke: currentColor; stroke-width: 1.4; }
-.tn h1 { font-family: var(--ys-serif); font-weight: 400; font-size: clamp(1.5rem, 3.4vw, 2.3rem); line-height: 1.1; margin: 12px 0 0; text-transform: uppercase; letter-spacing: .01em; text-wrap: balance; }
-.tn h1 em { font-style: italic; text-transform: none; }
-.tn-lead { margin: 6px 0 0; max-width: 70ch; font-size: .95rem; line-height: 1.55; font-weight: 300; }
-.tn-lead b { font-weight: 600; }
-.tn-kicker { font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: var(--ys-orange); font-weight: 500; display: flex; align-items: center; gap: 10px; margin: 0 0 10px; }
-.tn-star { width: 14px; height: 14px; fill: var(--ys-orange); flex: none; }
-.tn h2 { font-family: var(--ys-serif); font-weight: 400; font-size: 1.75rem; margin: 0 0 6px; line-height: 1.15; }
-.tn h2 em { font-style: italic; }
-.tn-sub { color: var(--ys-green-2); font-size: 13px; margin: 0 0 18px; }
-.tn-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; }
-.tn-card { background: var(--ys-bg); border: 1px solid var(--ys-green); border-radius: 28px; padding: 24px 26px; min-width: 0; }
-.tn-card.tn-blue { background: linear-gradient(160deg, var(--ys-bg), var(--ys-blue)); }
-.tn-card.tn-peach { background: linear-gradient(160deg, var(--ys-bg), #fde6d9); }
-.tn-tile-label { font-size: 11px; color: var(--ys-green-2); text-transform: uppercase; letter-spacing: .18em; font-weight: 500; }
-.tn-big { font-family: var(--ys-serif); font-weight: 400; font-size: 3.4rem; line-height: 1; margin-top: 10px; font-variant-numeric: lining-nums tabular-nums; color: var(--ys-green); }
-.tn-big.tn-accent { color: var(--ys-orange); }
-.tn-tile-note { font-size: 12.5px; color: var(--ys-green-2); margin-top: 8px; }
-.tn-week-wrap { overflow-x: auto; padding-bottom: 4px; }
-.tn-week { display: grid; grid-template-columns: repeat(7, minmax(118px, 1fr)); gap: 10px; min-width: 860px; }
-.tn-day { display: flex; flex-direction: column; gap: 8px; min-height: 140px; background: var(--ys-sand); border-radius: 22px; padding: 12px 10px; }
-.tn-day-name { font-size: 12px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; text-align: center; padding-bottom: 6px; }
-.tn-chip { background: var(--ys-bg); border-radius: 14px; padding: 8px 10px 8px 12px; font-size: 12.5px; line-height: 1.35; border-left: 4px solid var(--chip); }
-.tn-chip b { font-weight: 600; font-variant-numeric: tabular-nums; display: block; }
-.tn-chip span { color: var(--ys-green-2); display: block; }
-.tn-legend { display: flex; flex-wrap: wrap; gap: 18px; font-size: 13px; margin-bottom: 16px; }
-.tn-legend i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 7px; vertical-align: -1px; }
-.tn-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
-.tn-bars { display: flex; flex-direction: column; gap: 12px; min-height: 140px; }
-.tn-bar-row { display: grid; grid-template-columns: 10em 1fr; gap: 12px; align-items: center; font-size: 14px; }
-.tn-bar-track { position: relative; height: 26px; }
-.tn-bar { height: 100%; border-radius: 999px; min-width: 4px; }
-.tn-bar-val { position: absolute; top: 50%; transform: translateY(-50%); font-size: 12.5px; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.tn-table-wrap { overflow-x: auto; border: 1px solid var(--ys-green); border-radius: 28px; background: var(--ys-bg); }
-.tn table { border-collapse: collapse; width: 100%; font-size: 14px; }
-.tn th { text-align: left; font-weight: 500; font-size: 11px; color: var(--ys-green-2); text-transform: uppercase; letter-spacing: .16em; padding: 16px 14px 12px; border-bottom: 1px solid var(--ys-line); white-space: nowrap; }
-.tn td { padding: 12px 14px; border-bottom: 1px solid var(--ys-line); vertical-align: top; }
-.tn tbody tr:last-child td { border-bottom: 0; }
-.tn td.tn-num { text-align: right; font-variant-numeric: tabular-nums; font-family: var(--ys-serif); font-size: 1.15rem; }
-.tn td.tn-muted { color: var(--ys-orange); font-size: 13px; }
-.tn-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 8px; }
-.tn-combo-box { background: linear-gradient(120deg, var(--ys-bg) 0%, var(--ys-blue-soft) 55%, var(--ys-blue) 100%); border-radius: 28px; padding: 28px; border: 1px solid var(--ys-green); }
-.tn-combo { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; max-width: 72ch; line-height: 1.5; }
-.tn-combo li { display: flex; gap: 10px; }
-.tn-combo li::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--ys-orange); margin-top: .5em; }
-.tn-combo b { font-weight: 600; }
-.tn-fail { color: var(--ys-orange); font-size: 13px; }
-.tn-watch .tn-table-wrap { border-style: dashed; }
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{margin:0;background:var(--cream);color:var(--dark);font-family:'Montserrat',Arial,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;margin:0;font-weight:600;}
+a{color:inherit;}
+.site-header{background:var(--green);color:var(--cream);padding:2.2rem 1.2rem 1.8rem;text-align:center;}
+.site-header .brand{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.05rem;font-weight:300;letter-spacing:.18em;text-transform:uppercase;opacity:.75;margin-bottom:.4rem;}
+.site-header h1{font-size:clamp(2rem,4vw,3rem);font-weight:500;letter-spacing:.03em;line-height:1.15;}
+.header-subtitle{font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;opacity:.75;margin-top:.6rem;}
+.sticky-nav{position:sticky;top:0;z-index:50;background:var(--white);border-bottom:1px solid var(--border);box-shadow:0 2px 12px rgba(44,44,42,.06);}
+.nav-inner{max-width:1600px;margin:0 auto;padding:0 1.2rem;display:flex;align-items:center;gap:.25rem;overflow-x:auto;}
+.nav-link{padding:.85rem 1rem;color:var(--mid);text-decoration:none;font-size:.92rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;border-bottom:2px solid transparent;}
+.nav-link:hover,.nav-link.active{color:var(--green);border-bottom-color:var(--green);}
+.nav-divider{width:1px;height:20px;background:var(--border);margin:0 .4rem;flex-shrink:0;}
+.wrap{max-width:1600px;margin:0 auto;padding:1.8rem 1.2rem 3.5rem;}
+.block{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.2rem 1.4rem;margin-bottom:1.6rem;scroll-margin-top:60px;}
+.block h3{font-size:1.6rem;color:var(--green);margin-bottom:.2rem;line-height:1.2;}
+.sub{font-size:14px;color:var(--mid);margin-bottom:.9rem;}
+.avg-row{display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem;}
+@media (max-width:620px){.avg-row{grid-template-columns:1fr 1fr;}}
+.avg-item{background:var(--green-pale);border-radius:10px;padding:.7rem;text-align:center;}
+.avg-item .lab{font-size:13.5px;font-weight:500;color:var(--mid);margin-bottom:3px;line-height:1.3;}
+.avg-item .val{font-weight:700;font-size:1.7rem;color:var(--green);}
+.avg-item.load{background:#f3f3f1;} .avg-item.load .val{color:#8a8a85;}
+.avg-item.acc .val{color:var(--orange);}
+.target-note{font-size:14px;color:var(--mid);font-style:italic;margin-top:.8rem;padding-top:.7rem;border-top:1px dashed var(--border);}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.6rem;margin-bottom:1.6rem;}
+.two .block{margin-bottom:0;min-width:0;}
+.ntable{border-collapse:collapse;font-size:15px;width:100%;}
+.ntable th{background:var(--green);color:#fff;font-weight:600;font-size:13.5px;padding:.6rem .7rem;text-align:center;line-height:1.25;}
+.ntable th:first-child,.ntable td:first-child{text-align:left;}
+.ntable td{padding:.55rem .7rem;border-bottom:1px solid var(--cream-dark);text-align:center;}
+.ntable a{color:var(--green);font-weight:600;text-decoration:none;}
+.week-wrap{overflow-x:auto;}
+.week{display:grid;grid-template-columns:repeat(7,minmax(120px,1fr));gap:.6rem;min-width:880px;}
+.wday{background:var(--cream);border-radius:10px;padding:.55rem;display:flex;flex-direction:column;gap:.45rem;}
+.wday-h{font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--green);text-align:center;}
+.wchip{background:var(--white);border:1px solid var(--border);border-radius:9px;padding:.4rem .55rem;font-size:13px;line-height:1.3;}
+.wchip b{display:block;font-size:14px;}
+.wchip span{display:block;font-weight:600;color:var(--green);}
+.wchip i{display:block;font-style:normal;color:var(--mid);font-size:12.5px;}
+.wempty{text-align:center;color:#b5b0a8;}
+.tbl-wrap{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);overflow-x:auto;margin-bottom:1.6rem;}
+.ttable{width:100%;border-collapse:collapse;font-size:14.5px;min-width:720px;}
+.ttable th{background:var(--green);color:#fff;font-weight:600;font-size:13px;letter-spacing:.03em;text-align:left;padding:.75rem .8rem;}
+.ttable th.c{text-align:center;}
+.ttable td{padding:.65rem .8rem;border-top:1px solid var(--cream-dark);vertical-align:middle;}
+.ttable tr.tfirst td{border-top:2px solid var(--border);}
+.ttable td.tname{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:1.35rem;color:var(--green);vertical-align:top;white-space:nowrap;scroll-margin-top:60px;}
+.ttable td.tname .effi{display:block;font-family:'Montserrat',Arial,sans-serif;font-size:12.5px;font-weight:500;color:var(--mid);margin-top:.3rem;}
+.ttable td.tcls b{display:block;font-weight:600;white-space:nowrap;}
+.ttable td.tcls span{font-size:12.5px;color:var(--mid);}
+.ttable td.tsty .note{font-size:12.5px;color:#c4621f;font-weight:500;margin-top:2px;}
+.ttable td.m{text-align:center;min-width:110px;background:#eef5e5;}
+.ttable td.m .v{font-weight:700;font-size:1.25rem;color:#3f6b1f;}
+.ttable td.m .s{font-size:12px;color:var(--mid);}
+.ttable td.wname{font-weight:600;}
+.block h3 .tag{font-family:'Montserrat',Arial,sans-serif;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);background:#f3f3f1;border-radius:999px;padding:.2rem .7rem;margin-left:.6rem;vertical-align:middle;white-space:nowrap;}
+.combo{margin:0;padding:0;list-style:none;}
+.combo li{font-size:14.5px;padding:.45rem 0;border-top:1px solid var(--cream-dark);}
+.combo li:first-child{border-top:none;}
+.combo b{color:var(--green);}
+footer{text-align:center;font-size:11px;color:var(--mid);padding:2rem 0 0;}
 </style>
-<style>.tn-chip { border-left-style: solid; border-left-width: 4px; }
-@media (max-width: 560px) { .tn-bar-row { grid-template-columns: 1fr; gap: 4px; } .tn-card { padding: 20px; } }</style>
 </head>
 <body>
-<div class="tn">
-  <header id="tn-head" class="tn-hero tn-pad">
-    <svg class="tn-orbits" viewBox="0 0 1000 360" preserveAspectRatio="none" aria-hidden="true"><circle cx="760" cy="180" r="330"></circle><ellipse cx="520" cy="200" rx="620" ry="90" transform="rotate(-8 520 200)"></ellipse></svg>
-    <div class="tn-logo"><svg viewBox="0 0 34 22" aria-hidden="true"><circle cx="17" cy="11" r="8.5"></circle><ellipse cx="17" cy="11.5" rx="15.5" ry="4" transform="rotate(10 17 11.5)"></ellipse></svg>Yoga Space</div>
-    <h1>Потребности <em>в&nbsp;преподавателях</em></h1>
-    <p class="tn-lead">Нужно <b>9</b> преподавателей на <b>17</b> занятий в неделю. Больше всего слотов открыто: <b>Пятницкая (6 зан.), Никитская (6 зан.)</b>.</p>
-  </header>
+<header class="site-header">
+  <div class="brand">Yoga Space</div>
+  <h1>Потребности в преподавателях</h1>
+  <div class="header-subtitle">Открытые слоты и кого ищем — по каждой студии</div>
+</header>
+<nav class="sticky-nav"><div class="nav-inner">
+  <a class="nav-link active" href="#svodka">Сводка</a>
+  <a class="nav-link" href="#raspisanie">Расписание</a>
+  <span class="nav-divider"></span>
+  <a class="nav-link" href="#dmitrovka">Дмитровка</a><a class="nav-link" href="#myasnitskaya">Мясницкая</a><a class="nav-link" href="#nikitskaya">Никитская</a><a class="nav-link" href="#pyatnitskaya">Пятницкая</a>
+  <span class="nav-divider"></span>
+  <a class="nav-link" href="#nablyudaem">Наблюдаем</a>
+</div></nav>
 
-  <section class="tn-tiles tn-pad">
-    <div class="tn-card">
-      <div class="tn-tile-label">Нужно преподавателей</div>
-      <div class="tn-big tn-accent">9</div>
-      <div class="tn-tile-note">По одному на каждый постоянный слот</div>
+<main class="wrap">
+  <div class="block" id="svodka">
+    <h3>Итого по всем студиям</h3>
+    <div class="sub">Один открытый слот — один преподаватель на все дни этого слота.</div>
+    <div class="avg-row">
+      <div class="avg-item acc"><div class="lab">Нужно преподавателей</div><div class="val">9</div></div>
+      <div class="avg-item"><div class="lab">Занятий в неделю</div><div class="val">17</div></div>
+      <div class="avg-item"><div class="lab">Студий с вакансиями</div><div class="val">4</div></div>
+      <div class="avg-item load"><div class="lab">Наблюдаем</div><div class="val">6</div></div>
     </div>
-    <div class="tn-card tn-peach">
-      <div class="tn-tile-label">Занятий в неделю</div>
-      <div class="tn-big">17</div>
-      <div class="tn-tile-note">Во всех 4 студиях</div>
-    </div>
-    <div class="tn-card tn-blue">
-      <div class="tn-tile-label">Наблюдаем</div>
-      <div class="tn-big">6</div>
-      <div class="tn-tile-note">Слотов под наблюдением, в счёт не входят</div>
-    </div>
-  </section>
+    <div class="target-note">Если преподаватели возьмут несколько студий, хватит 6–7 человек — варианты ниже.</div>
+  </div>
 
-  <section class="tn-pad">
-    <p class="tn-kicker"><svg class="tn-star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l1.6 6.1 5.5-3.2-3.2 5.5L20 10l-6.1 1.6 3.2 5.5-5.5-3.2L10 20l-1.6-6.1-5.5 3.2 3.2-5.5L0 10l6.1-1.6-3.2-5.5 5.5 3.2z"/></svg>Расписание</p>
-    <h2>Открытые слоты <em>по дням недели</em></h2>
-    <div class="tn-legend"><span><i style="background:#5c6937"></i>Мясницкая</span><span><i style="background:#f0803b"></i>Пятницкая</span><span><i style="background:#a2b9c9"></i>Дмитровка</span><span><i style="background:#cb9f86"></i>Никитская</span></div>
-    <div class="tn-week-wrap"><div class="tn-week"><div class="tn-day"><div class="tn-day-name">Пн</div><div class="tn-chip" style="border-left-color:#a2b9c9"><b>9:30 · Дмитровка</b><span>Хатха / виньяса</span></div><div class="tn-chip" style="border-left-color:#5c6937"><b>11:30 · Мясницкая</b><span>Хатха / виньяса</span></div><div class="tn-chip" style="border-left-color:#f0803b"><b>12:00–13:30 · Пятницкая</b><span>Хатха</span></div><div class="tn-chip" style="border-left-color:#cb9f86"><b>14:00 · Никитская</b><span>Хатха / инь</span></div></div><div class="tn-day"><div class="tn-day-name">Вт</div><div class="tn-chip" style="border-left-color:#cb9f86"><b>14:00 · Никитская</b><span>Хатха</span></div><div class="tn-chip" style="border-left-color:#f0803b"><b>20:15–21:35 · Пятницкая</b><span>Мягкая / начинающие</span></div></div><div class="tn-day"><div class="tn-day-name">Ср</div><div class="tn-chip" style="border-left-color:#f0803b"><b>12:00–13:30 · Пятницкая</b><span>Хатха</span></div><div class="tn-chip" style="border-left-color:#cb9f86"><b>14:00 · Никитская</b><span>Хатха / инь</span></div></div><div class="tn-day"><div class="tn-day-name">Чт</div><div class="tn-chip" style="border-left-color:#cb9f86"><b>14:00 · Никитская</b><span>Хатха</span></div><div class="tn-chip" style="border-left-color:#f0803b"><b>20:15–21:35 · Пятницкая</b><span>Мягкая / начинающие</span></div></div><div class="tn-day"><div class="tn-day-name">Пт</div><div class="tn-chip" style="border-left-color:#a2b9c9"><b>9:30 · Дмитровка</b><span>Хатха / виньяса</span></div><div class="tn-chip" style="border-left-color:#5c6937"><b>11:30 · Мясницкая</b><span>Хатха / виньяса</span></div><div class="tn-chip" style="border-left-color:#f0803b"><b>12:00–13:30 · Пятницкая</b><span>Хатха</span></div><div class="tn-chip" style="border-left-color:#cb9f86"><b>14:00 · Никитская</b><span>Хатха / инь</span></div><div class="tn-chip" style="border-left-color:#a2b9c9"><b>20:30 · Дмитровка</b><span>Сильная виньяса</span></div></div><div class="tn-day"><div class="tn-day-name">Сб</div></div><div class="tn-day"><div class="tn-day-name">Вс</div><div class="tn-chip" style="border-left-color:#cb9f86"><b>10:00 · Никитская</b><span>Мягкая / начинающие</span></div><div class="tn-chip" style="border-left-color:#f0803b"><b>16:30–18:00 · Пятницкая</b><span>Мягкая / начинающие</span></div></div></div></div>
-  </section>
-
-  <section class="tn-two tn-pad">
-    <div class="tn-card">
-      <h2>По <em>студиям</em></h2>
-      <p class="tn-sub">Занятий в неделю и сколько нужно преподавателей</p>
-      <div class="tn-bars"><div class="tn-bar-row"><div>Мясницкая</div><div class="tn-bar-track"><div class="tn-bar" style="width:18.3%;background:#5c6937"></div><span class="tn-bar-val" style="left:calc(18.3% + 8px)">2 зан. · 1 преп.</span></div></div>
-<div class="tn-bar-row"><div>Пятницкая</div><div class="tn-bar-track"><div class="tn-bar" style="width:55.0%;background:#f0803b"></div><span class="tn-bar-val" style="left:calc(55.0% + 8px)">6 зан. · 3 преп.</span></div></div>
-<div class="tn-bar-row"><div>Дмитровка</div><div class="tn-bar-track"><div class="tn-bar" style="width:27.5%;background:#a2b9c9"></div><span class="tn-bar-val" style="left:calc(27.5% + 8px)">3 зан. · 2 преп.</span></div></div>
-<div class="tn-bar-row"><div>Никитская</div><div class="tn-bar-track"><div class="tn-bar" style="width:55.0%;background:#cb9f86"></div><span class="tn-bar-val" style="left:calc(55.0% + 8px)">6 зан. · 3 преп.</span></div></div></div>
+  <div class="two">
+    <div class="block">
+      <h3>По студиям</h3>
+      <div class="sub">Сколько преподавателей и занятий нужно</div>
+      <table class="ntable"><thead><tr><th>Студия</th><th>Преподавателей</th><th>Занятий/нед.</th></tr></thead><tbody><tr><td><a href="#dmitrovka">Дмитровка</a></td><td><b>2</b></td><td>3</td></tr><tr><td><a href="#myasnitskaya">Мясницкая</a></td><td><b>1</b></td><td>2</td></tr><tr><td><a href="#nikitskaya">Никитская</a></td><td><b>3</b></td><td>6</td></tr><tr><td><a href="#pyatnitskaya">Пятницкая</a></td><td><b>3</b></td><td>6</td></tr></tbody></table>
     </div>
-    <div class="tn-card">
-      <h2>По <em>направлениям</em></h2>
-      <p class="tn-sub">Каких преподавателей ищем</p>
-      <div class="tn-bars"><div class="tn-bar-row"><div>Мягкая / начинающие</div><div class="tn-bar-track"><div class="tn-bar" style="width:44.0%;background:#aeb49c"></div><span class="tn-bar-val" style="left:calc(44.0% + 8px)">4 зан. · 3 преп.</span></div></div>
-<div class="tn-bar-row"><div>Хатха</div><div class="tn-bar-track"><div class="tn-bar" style="width:55.0%;background:#aeb49c"></div><span class="tn-bar-val" style="left:calc(55.0% + 8px)">5 зан. · 2 преп.</span></div></div>
-<div class="tn-bar-row"><div>Хатха / виньяса</div><div class="tn-bar-track"><div class="tn-bar" style="width:44.0%;background:#aeb49c"></div><span class="tn-bar-val" style="left:calc(44.0% + 8px)">4 зан. · 2 преп.</span></div></div>
-<div class="tn-bar-row"><div>Хатха / инь</div><div class="tn-bar-track"><div class="tn-bar" style="width:33.0%;background:#aeb49c"></div><span class="tn-bar-val" style="left:calc(33.0% + 8px)">3 зан. · 1 преп.</span></div></div>
-<div class="tn-bar-row"><div>Сильная виньяса</div><div class="tn-bar-track"><div class="tn-bar" style="width:11.0%;background:#aeb49c"></div><span class="tn-bar-val" style="left:calc(11.0% + 8px)">1 зан. · 1 преп.</span></div></div></div>
+    <div class="block">
+      <h3>По направлениям</h3>
+      <div class="sub">Каких преподавателей ищем</div>
+      <table class="ntable"><thead><tr><th>Направление</th><th>Преподавателей</th><th>Занятий/нед.</th></tr></thead><tbody><tr><td>Мягкая / начинающие</td><td><b>3</b></td><td>4</td></tr><tr><td>Хатха</td><td><b>2</b></td><td>5</td></tr><tr><td>Хатха / виньяса</td><td><b>2</b></td><td>4</td></tr><tr><td>Хатха / инь</td><td><b>1</b></td><td>3</td></tr><tr><td>Сильная виньяса</td><td><b>1</b></td><td>1</td></tr></tbody></table>
     </div>
-  </section>
+  </div>
 
-  <section class="tn-pad">
-    <p class="tn-kicker"><svg class="tn-star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l1.6 6.1 5.5-3.2-3.2 5.5L20 10l-6.1 1.6 3.2 5.5-5.5-3.2L10 20l-1.6-6.1-5.5 3.2 3.2-5.5L0 10l6.1-1.6-3.2-5.5 5.5 3.2z"/></svg>Кого ищем</p>
-    <h2>Все открытые <em>слоты</em></h2>
-    <p class="tn-sub">Один слот: один преподаватель на все дни слота</p>
-    <div class="tn-table-wrap">
-      <table>
-        <thead><tr><th>Студия</th><th>Дни</th><th>Время</th><th>Направление</th><th>Пожелания</th><th>Занятий</th></tr></thead>
-        <tbody><tr><td><span class="tn-dot" style="background:#5c6937"></span>Мясницкая</td><td>Пн Пт</td><td>11:30</td><td>Хатха или виньяса</td><td class="tn-muted"></td><td class="tn-num">2</td></tr><tr><td><span class="tn-dot" style="background:#f0803b"></span>Пятницкая</td><td>Пн Ср Пт</td><td>12:00–13:30</td><td>Хатха, все уровни</td><td class="tn-muted">Точно не силовой класс, можно с интересными элементами</td><td class="tn-num">3</td></tr><tr><td><span class="tn-dot" style="background:#f0803b"></span>Пятницкая</td><td>Вс</td><td>16:30–18:00</td><td>Мягкая для начинающих или нестандартный формат</td><td class="tn-muted">1 раз в неделю</td><td class="tn-num">1</td></tr><tr><td><span class="tn-dot" style="background:#f0803b"></span>Пятницкая</td><td>Вт Чт</td><td>20:15–21:35</td><td>Мягкая, женская, терапевтическая</td><td class="tn-muted"></td><td class="tn-num">2</td></tr><tr><td><span class="tn-dot" style="background:#a2b9c9"></span>Дмитровка</td><td>Пн Пт</td><td>9:30</td><td>Хатха или виньяса, все уровни или начинающие</td><td class="tn-muted"></td><td class="tn-num">2</td></tr><tr><td><span class="tn-dot" style="background:#a2b9c9"></span>Дмитровка</td><td>Пт</td><td>20:30</td><td>Виньяса</td><td class="tn-muted">Нужен сильный преподаватель</td><td class="tn-num">1</td></tr><tr><td><span class="tn-dot" style="background:#cb9f86"></span>Никитская</td><td>Вс</td><td>10:00</td><td>Для начинающих</td><td class="tn-muted"></td><td class="tn-num">1</td></tr><tr><td><span class="tn-dot" style="background:#cb9f86"></span>Никитская</td><td>Вт Чт</td><td>14:00</td><td>Хатха, начинающие</td><td class="tn-muted"></td><td class="tn-num">2</td></tr><tr><td><span class="tn-dot" style="background:#cb9f86"></span>Никитская</td><td>Пн Ср Пт</td><td>14:00</td><td>Хатха все уровни или инь</td><td class="tn-muted"></td><td class="tn-num">3</td></tr></tbody>
-      </table>
-    </div>
-  </section>
+  <div class="block" id="raspisanie">
+    <h3>Расписание открытых слотов</h3>
+    <div class="sub">Все вакансии по дням недели</div>
+    <div class="week-wrap"><div class="week"><div class="wday"><div class="wday-h">Пн</div><div class="wchip"><b>9:30</b><span>Дмитровка</span><i>Хатха / виньяса</i></div><div class="wchip"><b>11:30</b><span>Мясницкая</span><i>Хатха / виньяса</i></div><div class="wchip"><b>12:00–13:30</b><span>Пятницкая</span><i>Хатха</i></div><div class="wchip"><b>14:00</b><span>Никитская</span><i>Хатха / инь</i></div></div><div class="wday"><div class="wday-h">Вт</div><div class="wchip"><b>14:00</b><span>Никитская</span><i>Хатха</i></div><div class="wchip"><b>20:15–21:35</b><span>Пятницкая</span><i>Мягкая / начинающие</i></div></div><div class="wday"><div class="wday-h">Ср</div><div class="wchip"><b>12:00–13:30</b><span>Пятницкая</span><i>Хатха</i></div><div class="wchip"><b>14:00</b><span>Никитская</span><i>Хатха / инь</i></div></div><div class="wday"><div class="wday-h">Чт</div><div class="wchip"><b>14:00</b><span>Никитская</span><i>Хатха</i></div><div class="wchip"><b>20:15–21:35</b><span>Пятницкая</span><i>Мягкая / начинающие</i></div></div><div class="wday"><div class="wday-h">Пт</div><div class="wchip"><b>9:30</b><span>Дмитровка</span><i>Хатха / виньяса</i></div><div class="wchip"><b>11:30</b><span>Мясницкая</span><i>Хатха / виньяса</i></div><div class="wchip"><b>12:00–13:30</b><span>Пятницкая</span><i>Хатха</i></div><div class="wchip"><b>14:00</b><span>Никитская</span><i>Хатха / инь</i></div><div class="wchip"><b>20:30</b><span>Дмитровка</span><i>Сильная виньяса</i></div></div><div class="wday"><div class="wday-h">Сб</div><div class=wempty>—</div></div><div class="wday"><div class="wday-h">Вс</div><div class="wchip"><b>10:00</b><span>Никитская</span><i>Мягкая / начинающие</i></div><div class="wchip"><b>16:30–18:00</b><span>Пятницкая</span><i>Мягкая / начинающие</i></div></div></div></div>
+  </div>
 
-  <section class="tn-pad"><div class="tn-combo-box">
-    <h2>Можно закрыть <em>меньшим составом</em></h2>
-    <p class="tn-sub">Если преподаватели возьмут несколько студий, хватит 6–7 человек</p>
-    <ul class="tn-combo">
-      <li><span><b>Воскресенье:</b> Никитская 10:00 и Пятницкая 16:30. Один мягкий преподаватель для начинающих.</span></li>
-      <li><span><b>Вт и Чт:</b> Никитская 14:00 и Пятницкая 20:15. Один мягкий преподаватель для начинающих.</span></li>
-      <li><span><b>Пн и Пт:</b> Дмитровка 9:30 и Мясницкая 11:30. Один преподаватель хатхи или виньясы, если он успевает доехать (проверить длительность занятия).</span></li>
+  <div class="tbl-wrap">
+    <table class="ttable">
+      <thead><tr><th>Студия</th><th>Слот</th><th>Направление и пожелания</th><th class="c">Занятий</th></tr></thead>
+      <tbody><tr class="tfirst"><td class="tname" rowspan="2" id="dmitrovka">Дмитровка<span class="effi">2 преподавателя · 3 зан./нед.</span></td><td class="tcls"><b>Пн, Пт · 9:30</b><span>Хатха / виньяса</span></td><td class="tsty">Хатха или виньяса, все уровни или начинающие</td><td class="m"><div class="v">2</div><div class="s">в неделю</div></td></tr><tr class=""><td class="tcls"><b>Пт · 20:30</b><span>Сильная виньяса</span></td><td class="tsty">Виньяса<div class="note">Нужен сильный преподаватель</div></td><td class="m"><div class="v">1</div><div class="s">в неделю</div></td></tr><tr class="tfirst"><td class="tname" rowspan="1" id="myasnitskaya">Мясницкая<span class="effi">1 преподаватель · 2 зан./нед.</span></td><td class="tcls"><b>Пн, Пт · 11:30</b><span>Хатха / виньяса</span></td><td class="tsty">Хатха или виньяса</td><td class="m"><div class="v">2</div><div class="s">в неделю</div></td></tr><tr class="tfirst"><td class="tname" rowspan="3" id="nikitskaya">Никитская<span class="effi">3 преподавателя · 6 зан./нед.</span></td><td class="tcls"><b>Вс · 10:00</b><span>Мягкая / начинающие</span></td><td class="tsty">Для начинающих</td><td class="m"><div class="v">1</div><div class="s">в неделю</div></td></tr><tr class=""><td class="tcls"><b>Вт, Чт · 14:00</b><span>Хатха</span></td><td class="tsty">Хатха, начинающие</td><td class="m"><div class="v">2</div><div class="s">в неделю</div></td></tr><tr class=""><td class="tcls"><b>Пн, Ср, Пт · 14:00</b><span>Хатха / инь</span></td><td class="tsty">Хатха все уровни или инь</td><td class="m"><div class="v">3</div><div class="s">в неделю</div></td></tr><tr class="tfirst"><td class="tname" rowspan="3" id="pyatnitskaya">Пятницкая<span class="effi">3 преподавателя · 6 зан./нед.</span></td><td class="tcls"><b>Пн, Ср, Пт · 12:00–13:30</b><span>Хатха</span></td><td class="tsty">Хатха, все уровни<div class="note">Точно не силовой класс, можно с интересными элементами</div></td><td class="m"><div class="v">3</div><div class="s">в неделю</div></td></tr><tr class=""><td class="tcls"><b>Вс · 16:30–18:00</b><span>Мягкая / начинающие</span></td><td class="tsty">Мягкая для начинающих или нестандартный формат<div class="note">1 раз в неделю</div></td><td class="m"><div class="v">1</div><div class="s">в неделю</div></td></tr><tr class=""><td class="tcls"><b>Вт, Чт · 20:15–21:35</b><span>Мягкая / начинающие</span></td><td class="tsty">Мягкая, женская, терапевтическая</td><td class="m"><div class="v">2</div><div class="s">в неделю</div></td></tr></tbody>
+    </table>
+  </div>
+
+  <div class="block">
+    <h3>Можно закрыть меньшим составом</h3>
+    <div class="sub">Если один преподаватель возьмёт слоты в двух студиях</div>
+    <ul class="combo">
+      <li><b>Воскресенье:</b> Никитская 10:00 и Пятницкая 16:30 — мягкий преподаватель для начинающих.</li>
+      <li><b>Вт и Чт:</b> Никитская 14:00 и Пятницкая 20:15 — мягкий преподаватель для начинающих.</li>
+      <li><b>Пн и Пт:</b> Дмитровка 9:30 и Мясницкая 11:30 — хатха или виньяса, если успевает доехать (проверить длительность занятия).</li>
     </ul>
-  </div></section>
+  </div>
 
-  <section class="tn-pad tn-watch">
-    <p class="tn-kicker"><svg class="tn-star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l1.6 6.1 5.5-3.2-3.2 5.5L20 10l-6.1 1.6 3.2 5.5-5.5-3.2L10 20l-1.6-6.1-5.5 3.2 3.2-5.5L0 10l6.1-1.6-3.2-5.5 5.5 3.2z"/></svg>Для себя</p>
-    <h2><em>Наблюдаем</em></h2>
-    <p class="tn-sub">Слоты, по которым решение пока не принято. В потребности не входят.</p>
-    <div class="tn-table-wrap">
-      <table>
+  <div class="block" id="nablyudaem">
+    <h3>Наблюдаем <span class="tag">в потребности не входит</span></h3>
+    <div class="sub">Слоты, по которым решение пока не принято</div>
+    <div class="tbl-wrap" style="margin-bottom:0;box-shadow:none">
+      <table class="ttable" style="min-width:520px">
         <thead><tr><th>Студия</th><th>Дни</th><th>Время</th><th>Преподаватель</th></tr></thead>
-        <tbody><tr><td><span class="tn-dot" style="background:#5c6937"></span>Мясницкая</td><td>Вт Чт</td><td>8:30</td><td>Настя Русова</td></tr><tr><td><span class="tn-dot" style="background:#5c6937"></span>Мясницкая</td><td>Ср Пт</td><td>9:30</td><td>Маша Иванова</td></tr><tr><td><span class="tn-dot" style="background:#5c6937"></span>Мясницкая</td><td>Пн Ср</td><td>13:00</td><td>Дима Барышников</td></tr><tr><td><span class="tn-dot" style="background:#a2b9c9"></span>Дмитровка</td><td>Пн</td><td>12:30</td><td></td></tr><tr><td><span class="tn-dot" style="background:#a2b9c9"></span>Дмитровка</td><td>Пт</td><td>14:30</td><td></td></tr><tr><td><span class="tn-dot" style="background:#cb9f86"></span>Никитская</td><td>Вт Чт</td><td>8:00</td><td>Вероника Ахметова</td></tr></tbody>
+        <tbody><tr><td>Дмитровка</td><td>Пн</td><td>12:30</td><td class="wname">—</td></tr><tr><td>Дмитровка</td><td>Пт</td><td>14:30</td><td class="wname">—</td></tr><tr><td>Мясницкая</td><td>Вт, Чт</td><td>8:30</td><td class="wname">Настя Русова</td></tr><tr><td>Мясницкая</td><td>Ср, Пт</td><td>9:30</td><td class="wname">Маша Иванова</td></tr><tr><td>Мясницкая</td><td>Пн, Ср</td><td>13:00</td><td class="wname">Дима Барышников</td></tr><tr><td>Никитская</td><td>Вт, Чт</td><td>8:00</td><td class="wname">Вероника Ахметова</td></tr></tbody>
       </table>
     </div>
-  </section>
-</div>
+  </div>
+
+  <footer>Yoga Space — внутренняя аналитика</footer>
+</main>
 </body>
 </html>
