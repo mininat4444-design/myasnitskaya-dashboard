@@ -2,462 +2,94 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Yoga Space — Промокоды</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    /* Основная палитра из брендбука */
-    --cream:    #fdf6f0;
-    --orange:   #f0803b;
-    --green:    #5c6937;
-    --blue:     #cae7fb;
-    --text:     #5c6937;
-    --muted:    #a5a09d;
-    --border:   rgba(92,105,55,0.12);
-
-    /* Фоны для месяцев */
-    --march-bg: rgba(240,128,59,0.08);
-    --april-bg: rgba(92,105,55,0.08);
-    --may-bg:   rgba(162,185,201,0.15);
-    --june-bg:  rgba(174,180,156,0.12);
-    --july-bg:  rgba(196,149,106,0.10);
-    --july:     #c4956a;
-    --aug-bg:   rgba(162,130,185,0.10);
-    --aug:      #8b6aab;
-    --sep-bg:   rgba(75,120,110,0.10);
-    --sep:      #4b786e;
-    --oct-bg:   rgba(180,100,80,0.10);
-    --nov-bg:   rgba(85,110,150,0.10);
-    --oct:      #b46450;
-    --nov:      #556e96;
-
-    /* Доп. палитра */
-    --green-mid: #7c8760;
-    --blue-mid:  #a2b9c9;
-    --sage:      #aeb49c;
-    --peach:     #f9c1a0;
-    --sage:      #aeb49c;
-  }
-
-  * { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
-  body {
-    background: var(--cream);
-    color: var(--text);
-    font-family: 'Jost', sans-serif;
-    font-weight: 300;
-    min-height: 100vh;
-    padding-bottom: 60px;
-  }
-
-  /* ─── HEADER ─── */
-  header {
-    background: var(--green);
-    padding: 22px 20px 18px;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-  }
-  .header-inner { display: flex; justify-content: space-between; align-items: flex-end; }
-  .brand {
-    font-family: 'Jost', sans-serif;
-    font-size: 9px;
-    font-weight: 400;
-    letter-spacing: 0.35em;
-    text-transform: uppercase;
-    color: rgba(253,246,240,0.5);
-    margin-bottom: 5px;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
-  .brand::before {
-    content: '';
-    display: inline-block;
-    width: 16px;
-    height: 16px;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='rgba(253,246,240,0.5)' stroke-width='1.2'%3E%3Cellipse cx='12' cy='12' rx='9' ry='9'/%3E%3Cellipse cx='12' cy='12' rx='9' ry='3.5' transform='rotate(-30 12 12)'/%3E%3C/svg%3E");
-    background-size: contain;
-    background-repeat: no-repeat;
-    flex-shrink: 0;
-  }
-  h1 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 30px;
-    font-weight: 300;
-    color: var(--cream);
-    line-height: 1;
-    letter-spacing: 0.02em;
-  }
-  h1 em { font-style: italic; color: var(--peach); }
-  .period-badge {
-    font-family: 'Jost', sans-serif;
-    font-size: 9px;
-    font-weight: 400;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-    color: rgba(253,246,240,0.65);
-    border: 1px solid rgba(253,246,240,0.2);
-    border-radius: 20px;
-    padding: 5px 12px;
-    white-space: nowrap;
-  }
-
-  /* ─── KPI ─── */
-  .kpi-main {
-    display: flex;
-    gap: 10px;
-    padding: 18px 16px 6px;
-  }
-  .kpi-tops {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
-    gap: 8px;
-    padding: 0 16px 4px;
-  }
-  .kpi {
-    background: white;
-    border-radius: 14px;
-    padding: 16px 18px 14px;
-    position: relative;
-    overflow: hidden;
-    border: 1px solid var(--border);
-  }
-  .kpi-main .kpi { flex: 1 1 0; min-width: 140px; }
-  .kpi::after {
-    content: '';
-    position: absolute;
-    bottom: 0; left: 0; right: 0;
-    height: 2px;
-  }
-  .kpi.orange::after { background: var(--orange); }
-  .kpi.olive::after  { background: var(--green); }
-  .kpi.blue::after   { background: var(--blue-mid); }
-  .kpi.sage::after   { background: var(--sage); }
-  .kpi-label {
-    font-size: 8px;
-    letter-spacing: 0.22em;
-    text-transform: uppercase;
-    color: var(--muted);
-    margin-bottom: 7px;
-    font-weight: 400;
-  }
-  .kpi-value {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 44px;
-    font-weight: 300;
-    line-height: 1;
-    color: var(--green);
-  }
-  .kpi-value sub { font-size: 11px; font-family: 'Jost', sans-serif; color: var(--muted); }
-  .kpi-value.sm { font-size: 20px; padding-top: 6px; line-height: 1.35; font-weight: 400; }
-  .kpi-sub { margin-top: 7px; font-size: 9px; color: var(--muted); display: flex; gap: 8px; flex-wrap: wrap; letter-spacing: 0.05em; }
-  .kpi-sub .m  { color: var(--orange); }
-  .kpi-sub .a  { color: var(--green); }
-  .kpi-sub .my { color: var(--blue-mid); }
-  .kpi-sub .ju  { color: var(--sage); }
-  .kpi-sub .jul { color: var(--july); }
-  .kpi-sub .aug { color: var(--aug); }
-  .kpi-sub .sep { color: var(--sep); }
-  .kpi-sub .oct { color: var(--oct); }
-  .kpi-sub .nov { color: var(--nov); }
-
-  /* ─── SECTION TITLE ─── */
-  .section-title {
-    font-size: 8px;
-    letter-spacing: 0.28em;
-    text-transform: uppercase;
-    color: var(--muted);
-    padding: 20px 16px 10px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-weight: 400;
-  }
-
-  /* ─── MONTH TABS ─── */
-  .month-tabs {
-    display: flex;
-    gap: 0;
-    margin: 0 16px 16px;
-    background: white;
-    border-radius: 12px;
-    padding: 4px;
-    border: 1px solid var(--border);
-    position: sticky;
-    top: 72px;
-    z-index: 90;
-    box-shadow: 0 2px 12px rgba(92,105,55,0.08);
-  }
-  .month-tab {
-    flex: 1;
-    text-align: center;
-    padding: 9px 4px;
-    font-size: 9px;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    color: var(--muted);
-    border-radius: 9px;
-    cursor: pointer;
-    transition: all 0.22s;
-    user-select: none;
-    font-weight: 400;
-  }
-  .month-tab.active-march  { background: var(--orange);  color: white; }
-  .month-tab.active-april  { background: var(--green);   color: white; }
-  .month-tab.active-may    { background: var(--blue-mid); color: white; }
-  .month-tab.active-june   { background: var(--sage);    color: white; }
-  .month-tab.active-july   { background: var(--july);    color: white; }
-  .month-tab.active-aug    { background: var(--aug);     color: white; }
-  .month-tab.active-sep    { background: var(--sep);     color: white; }
-  .month-tab.active-oct    { background: var(--oct);     color: white; }
-  .month-tab.active-nov    { background: var(--nov);     color: white; }
-  .month-tab.active-charts { background: var(--green);   color: white; }
-
-  .tab-content { display: none; }
-  .tab-content.active { display: block; }
-
-  /* ─── CHARTS ─── */
-  .chart-card {
-    background: white;
-    margin: 0 16px 12px;
-    border-radius: 14px;
-    padding: 18px 16px;
-    border: 1px solid var(--border);
-  }
-  .chart-title {
-    font-size: 9px;
-    letter-spacing: 0.22em;
-    text-transform: uppercase;
-    color: var(--muted);
-    margin-bottom: 16px;
-    padding-bottom: 10px;
-    border-bottom: 1px solid var(--border);
-    font-weight: 400;
-  }
-  .bar-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
-  .bar-label { font-size: 10px; color: var(--muted); width: 120px; flex-shrink: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .bar-track { flex: 1; height: 6px; background: var(--cream); border-radius: 3px; overflow: hidden; }
-  .bar-fill { height: 100%; border-radius: 3px; transition: width 1.2s cubic-bezier(0.16,1,0.3,1); width: 0; }
-  .bar-num { font-size: 12px; color: var(--green); width: 22px; text-align: right; flex-shrink: 0; font-weight: 400; }
-  .orange-bar .bar-fill { background: var(--orange); }
-  .olive-bar  .bar-fill { background: var(--green); }
-  .blue-bar   .bar-fill { background: var(--blue-mid); }
-  .sage-bar   .bar-fill { background: var(--sage); }
-  .july-bar   .bar-fill { background: var(--july); }
-  .aug-bar    .bar-fill { background: var(--aug); }
-  .sep-bar    .bar-fill { background: var(--sep); }
-  .oct-bar    .bar-fill { background: var(--oct); }
-  .nov-bar    .bar-fill { background: var(--nov); }
-
-  /* ─── MONTH PILL ─── */
-  .month-pill {
-    display: inline-block;
-    font-size: 8px;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    padding: 4px 12px;
-    border-radius: 20px;
-    margin-bottom: 10px;
-    margin-top: 14px;
-    font-weight: 400;
-  }
-  .month-pill.march { background: var(--march-bg); color: var(--orange); }
-  .month-pill.april { background: var(--april-bg); color: var(--green); }
-  .month-pill.may   { background: var(--may-bg);   color: var(--blue-mid); }
-  .month-pill.june  { background: var(--june-bg);  color: var(--sage); }
-  .month-pill.july  { background: var(--july-bg);  color: var(--july); }
-  .month-pill.aug   { background: var(--aug-bg);   color: var(--aug); }
-  .month-pill.sep   { background: var(--sep-bg);   color: var(--sep); }
-  .month-pill.oct   { background: var(--oct-bg);   color: var(--oct); }
-  .month-pill.nov   { background: var(--nov-bg);   color: var(--nov); }
-
-  /* ─── PARTNER CARDS ─── */
-  .partner-card {
-    background: white;
-    margin: 0 16px 10px;
-    border-radius: 14px;
-    border: 1px solid var(--border);
-    overflow: hidden;
-    transition: box-shadow 0.2s;
-  }
-  .partner-card.active-m  { border-color: rgba(240,128,59,0.3); }
-  .partner-card.active-a  { border-color: rgba(92,105,55,0.25); }
-  .partner-card.active-my { border-color: rgba(162,185,201,0.5); }
-  .partner-card.active-ju  { border-color: rgba(174,180,156,0.5); }
-  .partner-card.active-jul { border-color: rgba(196,149,106,0.5); }
-  .partner-card.active-aug { border-color: rgba(139,106,171,0.5); }
-  .partner-card.active-sep { border-color: rgba(75,120,110,0.5); }
-  .partner-header {
-    padding: 15px 16px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    cursor: pointer;
-    user-select: none;
-  }
-  .partner-name {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 19px;
-    font-weight: 300;
-    color: var(--green);
-    line-height: 1.1;
-    letter-spacing: 0.01em;
-  }
-  .partner-promo {
-    font-size: 9px;
-    color: var(--muted);
-    margin-top: 2px;
-    letter-spacing: 0.08em;
-    font-family: 'Jost', sans-serif;
-  }
-  .partner-total {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 34px;
-    font-weight: 300;
-    flex-shrink: 0;
-    margin-left: 12px;
-    line-height: 1;
-  }
-  .partner-total.march-col { color: var(--orange); }
-  .partner-total.april-col { color: var(--green); }
-  .partner-total.may-col   { color: var(--blue-mid); }
-  .partner-total.june-col  { color: var(--sage); }
-  .partner-total.july-col  { color: var(--july); }
-  .partner-total.aug-col   { color: var(--aug); }
-  .partner-total.sep-col   { color: var(--sep); }
-  .partner-total.oct-col   { color: var(--oct); }
-  .partner-total.nov-col   { color: var(--nov); }
-  .partner-total.zero { font-size: 20px; color: rgba(92,105,55,0.15); }
-  .partner-chevron {
-    font-size: 9px;
-    color: var(--muted);
-    margin-left: 8px;
-    transition: transform 0.25s;
-    flex-shrink: 0;
-    opacity: 0.5;
-  }
-  .partner-card.open .partner-chevron { transform: rotate(180deg); }
-  .partner-body {
-    display: none;
-    padding: 0 16px 16px;
-    border-top: 1px solid var(--border);
-  }
-  .partner-card.open .partner-body { display: block; }
-
-  .month-block { margin-top: 14px; }
-  .month-label {
-    font-size: 8px;
-    letter-spacing: 0.22em;
-    text-transform: uppercase;
-    margin-bottom: 10px;
-    display: flex;
-    align-items: center;
-    gap: 7px;
-    font-weight: 400;
-  }
-  .month-label.march { color: var(--orange); }
-  .month-label.april { color: var(--green); }
-  .month-label.may   { color: var(--blue-mid); }
-  .month-label.june  { color: var(--sage); }
-  .month-label.july  { color: var(--july); }
-  .month-label.aug   { color: var(--aug); }
-  .month-label.sep   { color: var(--sep); }
-  .month-label.oct   { color: var(--oct); }
-  .month-label.nov   { color: var(--nov); }
-  .month-label::before {
-    content: '';
-    display: inline-block;
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: currentColor;
-    flex-shrink: 0;
-  }
-
-  .studio-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 6px; }
-  .studio-cell {
-    background: var(--cream);
-    border-radius: 10px;
-    padding: 11px 13px;
-    display: flex;
-    flex-direction: column;
-    gap: 3px;
-    border: 1px solid transparent;
-  }
-  .studio-cell.has-value.march { background: var(--march-bg); border-color: rgba(240,128,59,0.12); }
-  .studio-cell.has-value.april { background: var(--april-bg); border-color: rgba(92,105,55,0.1); }
-  .studio-cell.has-value.may   { background: var(--may-bg);   border-color: rgba(162,185,201,0.2); }
-  .studio-cell.has-value.june  { background: var(--june-bg);  border-color: rgba(174,180,156,0.25); }
-  .studio-cell.has-value.july  { background: var(--july-bg);  border-color: rgba(196,149,106,0.25); }
-  .studio-cell.has-value.aug   { background: var(--aug-bg);   border-color: rgba(139,106,171,0.25); }
-  .studio-cell.has-value.sep   { background: var(--sep-bg);   border-color: rgba(75,120,110,0.25); }
-  .studio-cell.has-value.oct   { background: var(--oct-bg);   border-color: rgba(180,100,80,0.25); }
-  .studio-cell.has-value.nov   { background: var(--nov-bg);   border-color: rgba(85,110,150,0.25); }
-  .studio-cell-name {
-    font-size: 8px;
-    letter-spacing: 0.12em;
-    color: var(--muted);
-    text-transform: uppercase;
-    font-weight: 400;
-  }
-  .studio-cell-val {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 26px;
-    font-weight: 300;
-    line-height: 1;
-  }
-  .studio-cell.has-value.march .studio-cell-val { color: var(--orange); }
-  .studio-cell.has-value.april .studio-cell-val { color: var(--green); }
-  .studio-cell.has-value.may   .studio-cell-val { color: var(--blue-mid); }
-  .studio-cell.has-value.june  .studio-cell-val { color: var(--sage); }
-  .studio-cell.has-value.july  .studio-cell-val { color: var(--july); }
-  .studio-cell.has-value.aug   .studio-cell-val { color: var(--aug); }
-  .studio-cell.has-value.sep   .studio-cell-val { color: var(--sep); }
-  .studio-cell.has-value.oct   .studio-cell-val { color: var(--oct); }
-  .studio-cell.has-value.nov   .studio-cell-val { color: var(--nov); }
-  .studio-cell:not(.has-value) .studio-cell-val { color: rgba(92,105,55,0.15); font-size: 16px; }
-
-  .no-sales {
-    text-align: center;
-    padding: 14px 0 4px;
-    font-size: 10px;
-    color: var(--muted);
-    letter-spacing: 0.1em;
-  }
-
-  /* ─── DIVIDER LINE ─── */
-  .thin-divider {
-    height: 1px;
-    background: var(--border);
-    margin: 4px 16px 0;
-  }
-
-  /* ─── FOOTER ─── */
-  footer {
-    text-align: center;
-    font-size: 8px;
-    letter-spacing: 0.28em;
-    color: var(--muted);
-    padding: 28px 16px 8px;
-    opacity: 0.5;
-    font-weight: 400;
-    text-transform: uppercase;
-  }
+:root {
+  --green: #5c6937;
+  --sage: #e6ebd8;
+  --cream: #fbf5ee;
+  --paper: #fff;
+  --border: #dbd0c2;
+  --ink: #303329;
+  --muted: #626659;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--cream); color: var(--ink); font: 15px/1.5 Montserrat, "Segoe UI", sans-serif; }
+button, input { font: inherit; }
+button:focus-visible, input:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+main { max-width: 1440px; margin: auto; padding: clamp(12px, 2.5vw, 32px); }
+header { margin-bottom: 18px; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px 20px; }
+h1 { color: var(--green); margin: 0; font-size: clamp(25px, 3vw, 34px); line-height: 1.2; }
+.period-badge, .month-pill { color: var(--green); background: var(--sage); border-radius: 999px; font-size: 13px; padding: 6px 12px; font-weight: 600; }
+.summary, .chart-card, .partner-card { background: var(--paper); border: 1px solid var(--border); border-radius: 14px; }
+.summary, .chart-card { padding: clamp(12px, 2vw, 22px); box-shadow: 0 6px 20px #49351b09; }
+.kpi-main, .kpi-tops { display: grid; gap: 10px; }
+.kpi-main { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.kpi-tops { grid-template-columns: repeat(auto-fit, minmax(min(142px, 100%), 1fr)); margin-top: 12px; }
+.kpi { padding: 12px 15px; background: var(--sage); border-radius: 12px; }
+.kpi-tops .kpi { background: var(--cream); }
+.kpi-label { color: var(--muted); font-size: 13px; }
+.kpi-value { color: var(--green); font-size: clamp(30px, 4vw, 42px); font-weight: 700; }
+.kpi-value sub { font-size: 12px; font-weight: 500; margin-left: 4px; vertical-align: baseline; }
+.kpi-value.sm { font-size: 16px; }
+.kpi-sub { color: var(--muted); font-size: 12px; display: flex; gap: 2px 10px; flex-wrap: wrap; }
+.month-tabs { display: flex; overflow-x: auto; margin: 20px 0 16px; background: var(--paper); border: 1px solid var(--border); border-radius: 12px; }
+.month-tab { flex: 1 0 auto; color: var(--muted); background: none; border: 0; border-bottom: 3px solid transparent; padding: 13px 12px 10px; cursor: pointer; font-weight: 600; font-size: 13px; white-space: nowrap; }
+.month-tab:hover { background: var(--cream); }
+.month-tab[aria-pressed="true"] { color: var(--green); border-bottom-color: var(--green); }
+.month-tab:focus-visible { outline-offset: -4px; }
+.tab-content, .partner-body { display: none; }
+.tab-content.active, .partner-card.open .partner-body { display: block; }
+.catalog-search { margin-bottom: 12px; }
+.catalog-search input { width: min(100%, 440px); border: 1px solid var(--border); border-radius: 9px; background: var(--paper); color: var(--ink); padding: 10px 13px; }
+.catalog-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 8px; }
+.partner-card { overflow: hidden; }
+.tab-content > .partner-card + .partner-card { margin-top: 7px; }
+.partner-header { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 15px; text-align: left; }
+button.partner-header { background: none; color: inherit; border: 0; cursor: pointer; }
+button.partner-header:hover { background: var(--sage); }
+button.partner-header:focus-visible { outline-offset: -3px; }
+.partner-name { font-weight: 650; }
+.partner-promo, .no-sales { font-size: 13px; color: var(--muted); overflow-wrap: anywhere; }
+.partner-total { color: var(--green); font-size: 21px; font-weight: 700; }
+.partner-total.zero, .partner-chevron { color: var(--muted); }
+.partner-chevron { margin-left: 9px; font-size: 10px; }
+.partner-card.open .partner-chevron { transform: rotate(180deg); }
+.partner-body { padding: 0 15px 14px; }
+.month-label, .chart-title { font-weight: 700; color: var(--green); margin-bottom: 8px; }
+.studio-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(105px, 100%), 1fr)); gap: 6px; }
+.studio-cell { background: var(--cream); border-radius: 8px; padding: 7px 9px; font-size: 12px; }
+.studio-cell.has-value { background: var(--sage); }
+.studio-cell-val { color: var(--green); font-size: 18px; font-weight: 700; }
+.chart-card + .chart-card { margin-top: 12px; }
+.month-pill { display: inline-block; margin: 8px 0; }
+.bar-row { display: grid; grid-template-columns: minmax(95px, 190px) minmax(32px, 1fr) 24px; gap: 8px; align-items: center; margin-bottom: 5px; font-size: 13px; }
+.bar-track { height: 8px; background: var(--sage); border-radius: 999px; overflow: hidden; }
+.bar-fill { width: 0; height: 100%; background: var(--green); border-radius: inherit; transition: width .35s ease-out; }
+.bar-num { text-align: right; font-weight: 600; }
+footer { margin-top: 18px; text-align: center; color: var(--muted); font-size: 12px; }
+@media (max-width: 440px) {
+  .kpi-main { grid-template-columns: 1fr; }
+  .bar-row { grid-template-columns: minmax(94px, 1fr) minmax(32px, 1fr) 24px; }
+}
+@media (prefers-reduced-motion: reduce) { .bar-fill { transition: none; } }
 </style>
 </head>
 <body>
+<main>
 
 <header>
   <div class="header-inner">
-    <div>
-      <div class="brand">Yoga Space</div>
-      <h1>Промо<em>коды</em></h1>
-    </div>
+    <h1>Промокоды</h1>
     <div class="period-badge">МАР — НОЯ 2026</div>
   </div>
 </header>
 
+<section class="summary" aria-label="Сводка продаж">
 <div class="kpi-main">
   <div class="kpi orange">
     <div class="kpi-label">Всего продаж</div>
@@ -518,23 +150,29 @@
   </div>
 </div>
 
-<div class="section-title" style="padding-top:16px"><span>Промокоды и продажи</span></div>
+</section>
 
-<div class="month-tabs">
-  <div class="month-tab active-march" id="tab-btn-catalog" onclick="switchTab('catalog')">Действующие промокоды</div>
-  <div class="month-tab" id="tab-btn-march"  onclick="switchTab('march')">Март</div>
-  <div class="month-tab"              id="tab-btn-april"  onclick="switchTab('april')">Апрель</div>
-  <div class="month-tab"              id="tab-btn-may"    onclick="switchTab('may')">Май</div>
-  <div class="month-tab"              id="tab-btn-june"   onclick="switchTab('june')">Июнь</div>
-  <div class="month-tab"              id="tab-btn-july"   onclick="switchTab('july')">Июль</div>
-  <div class="month-tab"              id="tab-btn-aug"    onclick="switchTab('aug')">Август</div>
-  <div class="month-tab"              id="tab-btn-sep"    onclick="switchTab('sep')">Сентябрь</div>
-  <div class="month-tab"              id="tab-btn-oct"    onclick="switchTab('oct')">Октябрь</div>
-  <div class="month-tab"              id="tab-btn-nov"    onclick="switchTab('nov')">Ноябрь</div>
-  <div class="month-tab"              id="tab-btn-charts" onclick="switchTab('charts')">Графики</div>
+<nav class="month-tabs" aria-label="Разделы дашборда">
+  <button type="button" aria-pressed="true" class="month-tab active-march" id="tab-btn-catalog" onclick="switchTab('catalog')">Действующие промокоды</button>
+  <button type="button" aria-pressed="false" class="month-tab" id="tab-btn-march"  onclick="switchTab('march')">Март</button>
+  <button type="button" aria-pressed="false" class="month-tab"              id="tab-btn-april"  onclick="switchTab('april')">Апрель</button>
+  <button type="button" aria-pressed="false" class="month-tab"              id="tab-btn-may"    onclick="switchTab('may')">Май</button>
+  <button type="button" aria-pressed="false" class="month-tab"              id="tab-btn-june"   onclick="switchTab('june')">Июнь</button>
+  <button type="button" aria-pressed="false" class="month-tab"              id="tab-btn-july"   onclick="switchTab('july')">Июль</button>
+  <button type="button" aria-pressed="false" class="month-tab"              id="tab-btn-aug"    onclick="switchTab('aug')">Август</button>
+  <button type="button" aria-pressed="false" class="month-tab"              id="tab-btn-sep"    onclick="switchTab('sep')">Сентябрь</button>
+  <button type="button" aria-pressed="false" class="month-tab"              id="tab-btn-oct"    onclick="switchTab('oct')">Октябрь</button>
+  <button type="button" aria-pressed="false" class="month-tab"              id="tab-btn-nov"    onclick="switchTab('nov')">Ноябрь</button>
+  <button type="button" aria-pressed="false" class="month-tab"              id="tab-btn-charts" onclick="switchTab('charts')">Графики</button>
+</nav>
+
+<div class="tab-content active" id="tab-catalog">
+  <div class="catalog-search">
+    <input id="catalog-search" type="search" aria-label="Поиск по партнёру или промокоду" placeholder="Найти партнёра или промокод…">
+  </div>
+  <div class="catalog-list" id="catalog-list"></div>
+  <p id="catalog-empty" hidden>Ничего не найдено</p>
 </div>
-
-<div class="tab-content active" id="tab-catalog"></div>
 <div class="tab-content" id="tab-march"></div>
 <div class="tab-content"        id="tab-april"></div>
 <div class="tab-content"        id="tab-may"></div>
@@ -567,8 +205,8 @@
     <div class="month-pill sep">Сентябрь</div>
     <div id="bars-sep" class="sep-bar"></div>
     <div class="month-pill oct">Октябрь</div>
-    <div class="month-pill nov">Ноябрь</div>
     <div id="bars-oct" class="oct-bar"></div>
+    <div class="month-pill nov">Ноябрь</div>
     <div id="bars-nov" class="nov-bar"></div>
   </div>
 </div>
@@ -637,7 +275,7 @@ let actM=0, actA=0, actMy=0, actJu=0, actJul=0, actAug=0, actSep=0, actOct=0, ac
 function studioGrid(arr, cls) {
   return studios.slice(0,arr.length).map((st,i)=>`
     <div class="studio-cell${arr[i]>0?' has-value '+cls:''}">
-      <div class="studio-cell-name">${st.substring(0,4)}.</div>
+      <div class="studio-cell-name">${st}</div>
       <div class="studio-cell-val">${arr[i]>0?arr[i]:'—'}</div>
     </div>`).join('');
 }
@@ -653,7 +291,7 @@ function buildList(containerId, monthIdx, monthCls, totalCls, activeCardCls, noS
     const card = document.createElement('div');
     card.className = `partner-card${s>0?' '+activeCardCls:''}`;
     card.innerHTML = `
-      <div class="partner-header" onclick="toggleCard(this)">
+      <button type="button" class="partner-header" aria-expanded="false" onclick="toggleCard(this)">
         <div>
           <div class="partner-name">${co}</div>
           <div class="partner-promo">${pr}</div>
@@ -662,7 +300,7 @@ function buildList(containerId, monthIdx, monthCls, totalCls, activeCardCls, noS
           <div class="partner-total ${s>0?totalCls:'zero'}">${s>0?s:'—'}</div>
           <div class="partner-chevron">▼</div>
         </div>
-      </div>
+      </button>
       <div class="partner-body">
         ${s>0?`<div class="month-block"><div class="month-label ${monthCls}">${noSalesText} — ${s} продаж</div><div class="studio-grid">${studioGrid(arr,monthCls)}</div></div>`:'<div class="no-sales">Продаж нет</div>'}
       </div>`;
@@ -670,13 +308,12 @@ function buildList(containerId, monthIdx, monthCls, totalCls, activeCardCls, noS
   });
 }
 
-const catalogContainer = document.getElementById('tab-catalog');
+const catalogContainer = document.getElementById('catalog-list');
 data.filter(([,code]) => activeCodes.has(code)).forEach(([name,code]) => {
   const card = document.createElement('div');
   card.className = 'partner-card';
   const header = document.createElement('div');
   header.className = 'partner-header';
-  header.style.cursor = 'default';
   const label = document.createElement('div');
   label.className = 'partner-name';
   label.textContent = name;
@@ -688,6 +325,16 @@ data.filter(([,code]) => activeCodes.has(code)).forEach(([name,code]) => {
   header.append(details);
   card.append(header);
   catalogContainer.append(card);
+});
+
+document.getElementById('catalog-search').addEventListener('input', event => {
+  const query = event.target.value.trim().toLocaleLowerCase('ru');
+  let matches = 0;
+  for (const card of catalogContainer.children) {
+    card.hidden = !card.textContent.toLocaleLowerCase('ru').includes(query);
+    if (!card.hidden) matches++;
+  }
+  document.getElementById('catalog-empty').hidden = matches > 0;
 });
 
 buildList('tab-march', 2, 'march', 'march-col', 'active-m',  'Март');
@@ -712,7 +359,9 @@ data.forEach(([,,m,a,my,ju,jul,aug,sep,oct,nov]) => {
   if(sum(sep)>0) actSep++; if(sum(oct)>0) actOct++; if(sum(nov)>0) actNov++;
 });
 
-function toggleCard(h) { h.parentElement.classList.toggle('open'); }
+function toggleCard(header) {
+  header.setAttribute('aria-expanded', header.parentElement.classList.toggle('open'));
+}
 
 // KPIs
 const tMs=sum(tM), tAs=sum(tA), tMys=sum(tMy), tJus=sum(tJu), tJuls=sum(tJul), tAugs=sum(tAug), tSeps=sum(tSep), tOcts=sum(tOct), tNovs=sum(tNov), grand=tMs+tAs+tMys+tJus+tJuls+tAugs+tSeps+tOcts+tNovs;
@@ -758,11 +407,10 @@ const maxS=Math.max(...tM,...tA,...tMy,...tJu,...tJul,...tAug,...tSep,...tOct,..
 });
 
 const tabIds   = ['catalog','march','april','may','june','july','aug','sep','oct','nov','charts'];
-const tabColors = ['active-march','active-march','active-april','active-may','active-june','active-july','active-aug','active-sep','active-oct','active-nov','active-charts'];
 
 function switchTab(name) {
-  tabIds.forEach((id,i) => {
-    document.getElementById(`tab-btn-${id}`).className = 'month-tab' + (id===name?' '+tabColors[i]:'');
+  tabIds.forEach(id => {
+    document.getElementById(`tab-btn-${id}`).setAttribute('aria-pressed', id===name);
     document.getElementById(`tab-${id}`).classList.toggle('active', id===name);
   });
   if(name==='catalog') return;
@@ -784,5 +432,6 @@ function animateBars(){
 document.querySelector('#tab-march .partner-card.active-m')?.querySelector('.partner-header')?.click();
 document.querySelector('#tab-aug .partner-card.active-aug')?.querySelector('.partner-header')?.click();
 </script>
+</main>
 </body>
 </html>
